@@ -1,0 +1,27 @@
+/Library/
+/Temp/
+/Obj/
+/Logs/
+/Reports/
+/UserSettings/
+/Build/
+/Builds/
+/Arduino/Build/
+/Arduino/Output/
+.vs/
+.idea/
+__pycache__/
+.DS_Store
+Thumbs.db
+*.csproj
+*.sln
+*.user
+*.log
+*.pdb
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12

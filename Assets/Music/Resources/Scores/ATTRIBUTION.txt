@@ -1,0 +1,247 @@
+CLASSICAL PRACTICE SCORE SOURCES
+Source MIDI files: Mutopia Project. Original compositions are historical works; typesetting/MIDI licenses below apply.
+Adaptation: upper melody (Prelude combines both hands), opening practice excerpt, original semitone pitches retained, mapped to seven zones; tempo adapted to the air-piano movement budget.
+Each derived score follows its source score license. Program code and instrument synthesis are separate from these score data.
+CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
+CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+
+Fur Elise - theme
+https://www.mutopiaproject.org/ftp/BeethovenLv/WoO59/fur_Elise_WoO59/
+Fur Elise 
+     BeethovenLv 
+     WoO 59 
+     
+     Piano 
+     1810 
+     Classical 
+     
+     
+     Breitkopf &amp; Haertel, 1888 
+     Public Domain 
+
+     fur_Elise_WoO59.ly 
+     fur_Elise_WoO59.mid 
+     fur_Elise_WoO59-a4.ps.gz 
+     fur_Elise_WoO59-a4.pdf 
+     fur_Elise_WoO59-let.ps.gz 
+     fur_Elise_WoO59-let.pdf 
+     fur_Elise_WoO59-preview.png 
+     120 
+     503 
+
+     Mutopia-2015/08/18-931 
+     Stelios Samelis 
+     
+     
+     keywords: fur elise, bagatelle no.25 
+     2.18.2
+
+Prelude in C - BWV 846
+https://www.mutopiaproject.org/ftp/BachJS/BWV846/wtk1-prelude1/
+Das Wohltemperierte Clavier I, Praeludium I 
+     BachJS 
+     BWV 846 
+     
+     Harpsichord, Piano 
+     
+     Baroque 
+     
+     
+     Unknown 
+     Public Domain 
+
+     wtk1-prelude1.ly 
+     wtk1-prelude1.mid 
+     wtk1-prelude1-a4.ps.gz 
+     wtk1-prelude1-a4.pdf 
+     wtk1-prelude1-let.ps.gz 
+     wtk1-prelude1-let.pdf 
+     wtk1-prelude1-preview.png 
+     98 
+     546 
+
+     Mutopia-2011/09/12-5 
+     Tobias Erbsland 
+     te@profzone.ch 
+     
+     
+     2.14.2
+
+Sonata K545 - theme
+https://www.mutopiaproject.org/ftp/MozartWA/KV545/K545-1/
+Sonata Facile - First movement 
+     MozartWA 
+     K 545 
+     
+     Piano 
+     
+     Classical 
+     
+     
+     IMSLP 
+     Creative Commons Attribution-ShareAlike 3.0 
+
+     K545-1.ly 
+     K545-1.mid 
+     K545-1-a4.ps.gz 
+     K545-1-a4.pdf 
+     K545-1-let.ps.gz 
+     K545-1-let.pdf 
+     K545-1-preview.png 
+     129 
+     539 
+
+     Mutopia-2013/09/01-998 
+     Alejandro Sierra 
+     algsierra@gmail.com 
+     
+     
+     2.16.1
+
+Turkish March - theme
+https://www.mutopiaproject.org/ftp/MozartWA/KV331/KV331_3_RondoAllaTurca/
+Sonate Opus KV 331 - Rondo Alla Turca 
+     MozartWA 
+     KV 331 
+     
+     Piano 
+     
+     Classical 
+     
+     
+     IMSLP 
+     Public Domain 
+
+     KV331_3_RondoAllaTurca-lys.zip 
+     KV331_3_RondoAllaTurca.mid 
+     KV331_3_RondoAllaTurca-a4.ps.gz 
+     KV331_3_RondoAllaTurca-a4.pdf 
+     KV331_3_RondoAllaTurca-let.ps.gz 
+     KV331_3_RondoAllaTurca-let.pdf 
+     KV331_3_RondoAllaTurca-preview.png 
+     103 
+     539 
+
+     Mutopia-2015/08/13-108 
+     Rune Zedeler and Chris Sawer 
+     chris@mutopiaproject.org 
+     
+     
+     2.16.2
+
+Canon in D - theme
+https://www.mutopiaproject.org/ftp/PachelbelJ/CanonInD/
+Canon in D 
+     PachelbelJ 
+     
+     
+     Violin 
+     
+     Baroque 
+     
+     
+     Jim Paterson www.mfiles.co.uk (with permission) 
+     Creative Commons Attribution 3.0 
+
+     CanonInD.ly 
+     CanonInD.mid 
+     CanonInD-a4.ps.gz 
+     CanonInD-a4.pdf 
+     CanonInD-let.ps.gz 
+     CanonInD-let.pdf 
+     CanonInD-preview.png 
+     46 
+     509 
+
+     Mutopia-2009/09/07-1700 
+     Anonymous 
+     
+     
+     
+     2.12.2
+
+The Four Seasons: Spring
+https://www.mutopiaproject.org/ftp/VivaldiA/O8/spring/
+La Primavera  /  Spring 
+     VivaldiA 
+     Op. 8, No. 1 
+     
+     Violin, Strings 
+     1725 
+     Baroque 
+     
+     
+     Performers' Facsimiles 
+     Creative Commons Attribution-ShareAlike 3.0 
+
+     spring-lys.zip 
+     spring-mids.zip 
+     spring-a4-pss.zip 
+     spring-a4-pdfs.zip 
+     spring-let-pss.zip 
+     spring-let-pdfs.zip 
+     spring-preview.png 
+     771 
+     548 
+
+     Mutopia-2010/02/08-301 
+     
+     smailliw@gmail.com 
+     
+     
+     2.12.3
+
+Gavotte en Rondeau
+https://www.mutopiaproject.org/ftp/BachJS/BWV1006/bwv-1006_3/
+BWV 1006 - Gavotte en Rondeau 
+     BachJS 
+     BWV 1006 
+     
+     Violine 
+     1720 
+     Baroque 
+     
+     
+     Bach-Gesellschaft Edition 1879 Band 27.1 
+     Creative Commons Attribution-ShareAlike 3.0 
+
+     bwv-1006_3.ly 
+     bwv-1006_3.mid 
+     bwv-1006_3-a4.ps.gz 
+     bwv-1006_3-a4.pdf 
+     bwv-1006_3-let.ps.gz 
+     bwv-1006_3-let.pdf 
+     bwv-1006_3-preview.png 
+     64 
+     510 
+
+     Mutopia-2008/07/13-1471 
+     Hajo Dezelski 
+     dl1sdz (at) gmail.com 
+     http://www.roxele.de/ 
+     
+     2.11.49
+
+Happy Birthday and Frere Jacques: original practice MIDI encoding of public-domain melodies, authored for this project.
+Featured five additions (2026-11-21):
+Jingle Bells: James Lord Pierpont, 1857, public-domain refrain; original single-voice practice MIDI encoding by this project.
+Sakkijarven polkka: traditional Finnish A strain, not a Vili Vesterinen recording or arrangement; original single-voice practice encoding, ornaments omitted.
+Traditional melody reference: John Chambers ABC collection, transcription 1998, https://trillian.mit.edu/~jc/music/abc/Finland/tune/Sakkijarven_polkka_Am.abc
+Csardas: Vittorio Monti (1868-1922), 1904, public-domain Allegro vivace theme, eight bars; original single-voice practice encoding, ornaments omitted.
+Score reference: Ricordi plate 102595, first edition/later printing, IMSLP #97351; see Reference/Scores/czardas-1904.pdf and https://imslp.org/wiki/Cs%C3%A1rd%C3%A1s_(Monti,_Vittorio)
+Viva la Vida: no notes or audio bundled; user-supplied melody MIDI import only, Level 3 slot.
+These are air-piano practice excerpts, not full concert arrangements. Generator: Tools/make_featured_scores.py.
+
+Ukko Nooa / Gubben Noak: traditional melody associated with C. M. Bellman. Original single-voice C-major practice MIDI encoding by this project, without third-party accompaniment or lyrics. Finnish melody reference: https://piano.markussilvo.fi/en/pieces/ukko-nooa/ ; Finnish teaching guide: https://suomikoulut.fi/wp-content/uploads/2023/07/suomi-koulun-opettajan-opas-2023_LOPULLINEN-VERSIO-29.6.23.pdf (p.130).
+Viva la Vida local import (2026-11-21): Hit Trax demonstration MIDI, obtained from https://www.mididb.com/coldplay/viva-la-vida-midi/ . Provider states permission from copyright owners to download demonstration files. Original song by Berryman/Buckland/Champion/Martin; all rights retained by the respective owners. This is not a public-domain or CC-licensed score. Raw demonstration MIDI is stored in Reference/Scores and the user's local ImportedSongs directory, not embedded as a Resources asset or bundled with the Windows player. Local practice selects track 5 (Vocal Guide), the first 38 melody notes, without lyrics or source audio. Download permission is not a redistribution license.
+
+Highlight practice arrangements (2026-11-21): Happy Birthday uses the final two phrases (13 notes, evened pickups); Jingle Bells uses the recognizable refrain hook with a short D-C closing cadence (13 notes); Ukko Nooa uses the upper phrase and closing theme (25 notes); Csardas uses the Allegro motif, a short flourish and a tonic closing cadence (18 notes). These project-authored practice arrangements preserve source melody pitches while simplifying form and hand timing; they are not full concert scores. Viva local demo import selects Vocal Guide melody notes 38 through 66 inclusive (29 notes, zero-based start=38), with a relaxed practice rhythm and the source's Db-Eb-Ab-Fm roots. The source MIDI remains a local import and is not embedded in the player.
+
+
+2026-11-22 CORE FIVE THEMES (core-themes-v5)
+Active catalog: Happy Birthday, Ukko Nooa, Ode to Joy, Canon in D, Fur Elise.
+Each representative theme is played once, not extended by practice loops. Semitone melody pitches retained; compact rhythmic adaptation and sensor-zone remapping for air piano, with optional sparse original dyad accompaniment.
+Canon: source CanonInD.mid, melody track 1, notes 26-58 (one-based), source beat 48 through tonic at 64. Jim Paterson (www.mfiles.co.uk, used by Mutopia with permission); typeset by Jonty Davis. Creative Commons Attribution 3.0, https://creativecommons.org/licenses/by/3.0/ . Adaptation by Desert Bloom project. Source and metadata retained in Reference/Scores/canon.mid and canon.rdf.
+Fur Elise: source fur_Elise_WoO59.mid, track 1 first35 notes, closing A4. Typesetting by Stelios Samelis, Mutopia-2015/08/18-931, Public Domain. Source and metadata retained in Reference/Scores/fur-elise.mid and fur-elise.rdf.
+Ode to Joy: public-domain Beethoven theme, original single-voice practice encoding, complete30-note main melody with cadences.
+All five are bundled; no Viva la Vida recording or MIDI is loaded or required in this version.

@@ -1,0 +1,3 @@
+default_fqbn: arduino:avr:mega:cpu=atmega2560
+# Upload/monitor port: COM3, provided by ../Mega2560.ps1.
+# No default_port here: Arduino CLI 1.5.1 tries to discover it even during offline compile.

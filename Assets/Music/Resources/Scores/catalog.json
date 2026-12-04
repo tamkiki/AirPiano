@@ -1,0 +1,64 @@
+{
+  "songs": [
+    {
+      "file": "happy-birthday",
+      "title": "Happy Birthday - final phrases",
+      "composer": "Traditional",
+      "category": "Traditional",
+      "id": "happy-birthday",
+      "level": 1,
+      "start": 12,
+      "limit": 13,
+      "track": 0,
+      "source": "Public-domain melody / original practice MIDI"
+    },
+    {
+      "file": "ukko-nooa",
+      "title": "Ukko Nooa - theme highlight",
+      "composer": "C. M. Bellman / Traditional",
+      "category": "Traditional",
+      "id": "ukko-nooa",
+      "level": 2,
+      "start": 13,
+      "limit": 25,
+      "track": 0,
+      "source": "Public-domain upper phrase and closing theme / original practice MIDI"
+    },
+    {
+      "file": "ode-to-joy",
+      "title": "Ode to Joy - theme",
+      "composer": "L. van Beethoven",
+      "category": "Classical",
+      "id": "ode-to-joy",
+      "level": 3,
+      "start": 0,
+      "limit": 30,
+      "track": 0,
+      "source": "Public-domain theme / original single-voice practice MIDI"
+    },
+    {
+      "file": "canon",
+      "title": "Canon in D - flowing variation",
+      "composer": "J. Pachelbel",
+      "category": "Classical",
+      "id": "canon",
+      "level": 4,
+      "start": 25,
+      "limit": 33,
+      "track": 1,
+      "source": "Mutopia / CanonInD / Jim Paterson, typeset by Jonty Davis / CC BY 3.0; melody beats 48-64"
+    },
+    {
+      "file": "fur-elise",
+      "title": "Fur Elise - opening theme",
+      "composer": "L. van Beethoven",
+      "category": "Classical",
+      "id": "fur-elise",
+      "level": 5,
+      "start": 0,
+      "limit": 35,
+      "track": 1,
+      "source": "Mutopia / fur_Elise_WoO59 / Stelios Samelis / Public Domain; opening A-theme through tonic cadence"
+    }
+  ]
+}

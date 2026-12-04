@@ -1,0 +1,148 @@
+{
+  "samples": [
+    {
+      "instrument": "Guitar",
+      "resource": "Instruments/Guitar/C3",
+      "midi": 48,
+      "rootHz": 130.76191
+    },
+    {
+      "instrument": "Guitar",
+      "resource": "Instruments/Guitar/E3",
+      "midi": 52,
+      "rootHz": 165.16172
+    },
+    {
+      "instrument": "Guitar",
+      "resource": "Instruments/Guitar/G3",
+      "midi": 55,
+      "rootHz": 196.37882
+    },
+    {
+      "instrument": "Guitar",
+      "resource": "Instruments/Guitar/A3",
+      "midi": 57,
+      "rootHz": 219.81667
+    },
+    {
+      "instrument": "Guitar",
+      "resource": "Instruments/Guitar/C4",
+      "midi": 60,
+      "rootHz": 262.9555
+    },
+    {
+      "instrument": "Guitar",
+      "resource": "Instruments/Guitar/E4",
+      "midi": 64,
+      "rootHz": 329.68249
+    },
+    {
+      "instrument": "Guitar",
+      "resource": "Instruments/Guitar/G4",
+      "midi": 67,
+      "rootHz": 392.67054
+    },
+    {
+      "instrument": "Guitar",
+      "resource": "Instruments/Guitar/A4",
+      "midi": 69,
+      "rootHz": 440.81889
+    },
+    {
+      "instrument": "Guitar",
+      "resource": "Instruments/Guitar/C5",
+      "midi": 72,
+      "rootHz": 526.24529
+    },
+    {
+      "instrument": "Guitar",
+      "resource": "Instruments/Guitar/E5",
+      "midi": 76,
+      "rootHz": 661.08638
+    },
+    {
+      "instrument": "Guitar",
+      "resource": "Instruments/Guitar/G5",
+      "midi": 79,
+      "rootHz": 783.14155
+    },
+    {
+      "instrument": "Guitar",
+      "resource": "Instruments/Guitar/C6",
+      "midi": 84,
+      "rootHz": 1049.67084
+    },
+    {
+      "instrument": "Kantele",
+      "resource": "Instruments/Kantele/K005",
+      "midi": 40,
+      "rootHz": 82.8235
+    },
+    {
+      "instrument": "Kantele",
+      "resource": "Instruments/Kantele/K009",
+      "midi": 47,
+      "rootHz": 124.14649
+    },
+    {
+      "instrument": "Kantele",
+      "resource": "Instruments/Kantele/K012",
+      "midi": 52,
+      "rootHz": 165.80266
+    },
+    {
+      "instrument": "Kantele",
+      "resource": "Instruments/Kantele/K014",
+      "midi": 55,
+      "rootHz": 196.68371
+    },
+    {
+      "instrument": "Kantele",
+      "resource": "Instruments/Kantele/K016",
+      "midi": 59,
+      "rootHz": 247.559
+    },
+    {
+      "instrument": "Kantele",
+      "resource": "Instruments/Kantele/K019",
+      "midi": 64,
+      "rootHz": 332.33783
+    },
+    {
+      "instrument": "Kantele",
+      "resource": "Instruments/Kantele/K021",
+      "midi": 67,
+      "rootHz": 394.59785
+    },
+    {
+      "instrument": "Kantele",
+      "resource": "Instruments/Kantele/K023",
+      "midi": 71,
+      "rootHz": 496.03718
+    },
+    {
+      "instrument": "Kantele",
+      "resource": "Instruments/Kantele/K026",
+      "midi": 76,
+      "rootHz": 661.74563
+    },
+    {
+      "instrument": "Kantele",
+      "resource": "Instruments/Kantele/K028",
+      "midi": 79,
+      "rootHz": 786.90906
+    },
+    {
+      "instrument": "Kantele",
+      "resource": "Instruments/Kantele/K030",
+      "midi": 83,
+      "rootHz": 991.60792
+    },
+    {
+      "instrument": "Kantele",
+      "resource": "Instruments/Kantele/K033",
+      "midi": 88,
+      "rootHz": 1327.77642
+    }
+  ]
+}

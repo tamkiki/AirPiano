@@ -1,0 +1,172 @@
+{
+  "samples": [
+    {
+      "resource": "Instruments/Violin/G3",
+      "rootHz": 195.786184
+    },
+    {
+      "resource": "Instruments/Violin/C4",
+      "rootHz": 260.3730337
+    },
+    {
+      "resource": "Instruments/Violin/E4",
+      "rootHz": 329.9786988
+    },
+    {
+      "resource": "Instruments/Violin/G4",
+      "rootHz": 392.4913426
+    },
+    {
+      "resource": "Instruments/Violin/A4",
+      "rootHz": 444.0457844
+    },
+    {
+      "resource": "Instruments/Violin/C5",
+      "rootHz": 523.0686308
+    },
+    {
+      "resource": "Instruments/Violin/E5",
+      "rootHz": 666.0245239
+    },
+    {
+      "resource": "Instruments/Violin/G5",
+      "rootHz": 787.3308596
+    },
+    {
+      "resource": "Instruments/Violin/C6",
+      "rootHz": 1045.2268206
+    },
+    {
+      "resource": "Instruments/Guitar/C3",
+      "rootHz": 130.8743573
+    },
+    {
+      "resource": "Instruments/Guitar/E3",
+      "rootHz": 165.1489909
+    },
+    {
+      "resource": "Instruments/Guitar/G3",
+      "rootHz": 196.2375772
+    },
+    {
+      "resource": "Instruments/Guitar/A3",
+      "rootHz": 221.1618864
+    },
+    {
+      "resource": "Instruments/Guitar/C4",
+      "rootHz": 262.8944614
+    },
+    {
+      "resource": "Instruments/Guitar/E4",
+      "rootHz": 329.6499527
+    },
+    {
+      "resource": "Instruments/Guitar/G4",
+      "rootHz": 392.6433822
+    },
+    {
+      "resource": "Instruments/Guitar/A4",
+      "rootHz": 440.7561871
+    },
+    {
+      "resource": "Instruments/Guitar/C5",
+      "rootHz": 526.1202772
+    },
+    {
+      "resource": "Instruments/Guitar/E5",
+      "rootHz": 660.9580141
+    },
+    {
+      "resource": "Instruments/Guitar/G5",
+      "rootHz": 783.1279219
+    },
+    {
+      "resource": "Instruments/Guitar/C6",
+      "rootHz": 1049.5508837
+    },
+    {
+      "resource": "Instruments/Kantele/K005",
+      "rootHz": 82.916251
+    },
+    {
+      "resource": "Instruments/Kantele/K009",
+      "rootHz": 124.2657903
+    },
+    {
+      "resource": "Instruments/Kantele/K012",
+      "rootHz": 165.953962
+    },
+    {
+      "resource": "Instruments/Kantele/K014",
+      "rootHz": 196.8506634
+    },
+    {
+      "resource": "Instruments/Kantele/K016",
+      "rootHz": 247.843925
+    },
+    {
+      "resource": "Instruments/Kantele/K019",
+      "rootHz": 332.408965
+    },
+    {
+      "resource": "Instruments/Kantele/K021",
+      "rootHz": 394.3564503
+    },
+    {
+      "resource": "Instruments/Kantele/K023",
+      "rootHz": 496.1469933
+    },
+    {
+      "resource": "Instruments/Kantele/K026",
+      "rootHz": 662.1914036
+    },
+    {
+      "resource": "Instruments/Kantele/K028",
+      "rootHz": 787.6273512
+    },
+    {
+      "resource": "Instruments/Kantele/K030",
+      "rootHz": 992.7376106
+    },
+    {
+      "resource": "Instruments/Kantele/K033",
+      "rootHz": 1327.4512885
+    },
+    {
+      "resource": "Piano/C3",
+      "rootHz": 130.6801863
+    },
+    {
+      "resource": "Piano/Ds3",
+      "rootHz": 155.5126005
+    },
+    {
+      "resource": "Piano/Fs3",
+      "rootHz": 184.9547151
+    },
+    {
+      "resource": "Piano/A3",
+      "rootHz": 220.5171759
+    },
+    {
+      "resource": "Piano/C4",
+      "rootHz": 262.0144923
+    },
+    {
+      "resource": "Piano/Ds4",
+      "rootHz": 312.050199
+    },
+    {
+      "resource": "Piano/Fs4",
+      "rootHz": 369.9217271
+    },
+    {
+      "resource": "Piano/A4",
+      "rootHz": 442.679125
+    },
+    {
+      "resource": "Piano/C5",
+      "rootHz": 525.8416075
+    }
+  ]
+}
